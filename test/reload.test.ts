@@ -23,6 +23,6 @@ it('loads the reload command in Pi', () => {
   const response = JSON.parse(result.stdout)
   expect(response.success).toBe(true)
   expect(response.data.commands).toEqual(expect.arrayContaining([
-    expect.objectContaining({ name: 'pi-reload-self-run', source: 'extension' }),
+    expect.objectContaining({ name: 'reload-and-continue', source: 'extension' }),
   ]))
 }, 35_000)
