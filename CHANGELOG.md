@@ -1,3 +1,9 @@
+## [1.0.2](https://github.com/34j/pi-reload-self/compare/v1.0.1...v1.0.2) (2026-12-13)
+
+### Bug Fixes
+
+* fix command name ([a611f47](https://github.com/34j/pi-reload-self/commit/a611f470dda68db9540a662cb609208fffdc832a))
+
 ## [1.0.1](https://github.com/34j/pi-reload-self/compare/v1.0.0...v1.0.1) (2026-11-24)
 
 ### Bug Fixes
